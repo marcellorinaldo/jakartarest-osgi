@@ -10,8 +10,8 @@ This implementation is **compliant** in respect to the corresponding OSGi Whiteb
 
 It uses:
 
-* Jersey 3.1.3
-* HK2 3.0.5 
+* Jersey 4.0.0
+* HK2 4.0.0-MR3
 
 When you want to run it, you currently have the choice between two different adapters / connectors:
 

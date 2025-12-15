@@ -7,7 +7,7 @@ org.eclipse.osgi-technology.rest:org.eclipse.osgitech.rest.sse:${project.version
 org.eclipse.osgi-technology.rest:org.eclipse.osgitech.rest.multipart:${project.version}
 
 org.apache.felix:org.apache.felix.http.jetty:5.0.4
-org.apache.felix:org.apache.felix.http.servlet-api:2.1.0
+org.apache.felix:org.apache.felix.http.servlet-api:6.1.0
 org.apache.felix:org.apache.felix.cm.json:2.0.0
 org.apache.felix:org.apache.felix.configurator:1.0.18
 org.apache.felix:org.apache.felix.configadmin:1.9.26
@@ -17,16 +17,16 @@ org.osgi:org.osgi.service.jakartars:2.0.0
 org.osgi:org.osgi.service.servlet:2.0.0
 
 # Jakarta EE API
-jakarta.servlet:jakarta.servlet-api:6.0.0
+jakarta.servlet:jakarta.servlet-api:6.1.0
 jakarta.activation:jakarta.activation-api:2.1.2
-jakarta.annotation:jakarta.annotation-api:2.1.1
+jakarta.annotation:jakarta.annotation-api:3.0.0
 jakarta.interceptor:jakarta.interceptor-api:2.1.0
 jakarta.json:jakarta.json-api:2.1.2
 jakarta.json.bind:jakarta.json.bind-api:3.0.0
 jakarta.jws:jakarta.jws-api:3.0.0
 jakarta.el:jakarta.el-api:5.0.1
 jakarta.transaction:jakarta.transaction-api:2.0.1
-jakarta.validation:jakarta.validation-api:3.0.2
+jakarta.validation:jakarta.validation-api:3.1.1
 jakarta.xml.bind:jakarta.xml.bind-api:4.0.0
 jakarta.xml.ws:jakarta.xml.ws-api:4.0.0
 jakarta.ws.rs:jakarta.ws.rs-api:3.1.0
@@ -50,13 +50,12 @@ org.glassfish.hk2:hk2-api:${hk2.version}
 org.glassfish.hk2.external:aopalliance-repackaged:${hk2.version}
 org.glassfish.hk2:hk2-locator:${hk2.version}
 org.glassfish.hk2:hk2-utils:${hk2.version}
-org.glassfish.hk2:osgi-resource-locator:1.0.3
+org.glassfish.hk2:osgi-resource-locator:3.0.0
 
 org.glassfish.jersey.inject:jersey-hk2:${jersey.version}
 org.glassfish.jersey.containers:jersey-container-jetty-http:${jersey.version}
 org.glassfish.jersey.containers:jersey-container-jetty-servlet:${jersey.version}
 org.glassfish.jersey.containers:jersey-container-servlet:${jersey.version}
-org.glassfish.jersey.containers:jersey-container-servlet-core:${jersey.version}
 org.glassfish.jersey.core:jersey-client:${jersey.version}
 org.glassfish.jersey.core:jersey-common:${jersey.version}
 org.glassfish.jersey.core:jersey-server:${jersey.version}
@@ -70,7 +69,7 @@ org.glassfish.jersey.media:jersey-media-moxy:${jersey.version}
 org.glassfish.jersey.media:jersey-media-multipart:${jersey.version}
 org.glassfish.jersey.media:jersey-media-sse:${jersey.version}
 
-org.javassist:javassist:3.29.2-GA
+org.javassist:javassist:3.30.2-GA
 org.jvnet.mimepull:mimepull:1.10.0
 org.eclipse.parsson:jakarta.json:1.1.5
 org.eclipse.parsson:parsson-media:1.1.5
